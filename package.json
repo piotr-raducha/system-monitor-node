@@ -1,0 +1,19 @@
+{
+  "name": "system-monitor-node",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "A Node.js system monitor that collects and displays system metrics",
+  "main": "index.js",
+  "bin": {
+    "sysmon": "bin/sysmon.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  }
+}
